@@ -4,6 +4,7 @@ https://www.reddit.com/r/LocalLLaMA/comments/18xz9it/augmentoolkit_easily_genera
 
 
 
+Mural board: https://app.mural.co/t/arrrr8784/m/arrrr8784/1709250332526/3b3d7dca2cc0d9424ce547701253b5011e0df4ba?sender=u44c5d12612b65b801ac86596
 
 Teams Chat:
 BC Laws API - https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html
