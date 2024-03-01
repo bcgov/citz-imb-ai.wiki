@@ -1,5 +1,8 @@
 Augmentoolkit — Easily Generate Quality Multi-Turn Data based on Human-Written Documents, using Local Models. Painlessly Finetune AI on Specific Domains - https://www.reddit.com/r/LocalLLaMA/comments/18xz9it/augmentoolkit_easily_generate_quality_multiturn/
 
+Fine-tune a pretrained model:
+https://huggingface.co/docs/transformers/training#train-in-native-pytorch
+
 
 Mural board: https://app.mural.co/t/arrrr8784/m/arrrr8784/1709250332526/3b3d7dca2cc0d9424ce547701253b5011e0df4ba?sender=u44c5d12612b65b801ac86596
 
