@@ -3,6 +3,8 @@ Augmentoolkit — Easily Generate Quality Multi-Turn Data based on Human-Written
 Fine-tune a pretrained model:
 https://huggingface.co/docs/transformers/training#train-in-native-pytorch
 
+Training with PyTorch:
+https://pytorch.org/tutorials/beginner/introyt/trainingyt.html#id1
 
 Mural board: https://app.mural.co/t/arrrr8784/m/arrrr8784/1709250332526/3b3d7dca2cc0d9424ce547701253b5011e0df4ba?sender=u44c5d12612b65b801ac86596
 
