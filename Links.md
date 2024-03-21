@@ -6,7 +6,7 @@ https://huggingface.co/docs/transformers/training#train-in-native-pytorch
 Training with PyTorch:
 https://pytorch.org/tutorials/beginner/introyt/trainingyt.html#id1
 
-Mural board: https://app.mural.co/t/arrrr8784/m/arrrr8784/1709250332526/3b3d7dca2cc0d9424ce547701253b5011e0df4ba?sender=u44c5d12612b65b801ac86596
+Mural board: https://app.mural.co/t/arrrr8784/m/arrrr8784/1709744732829/bded4a180305a75ec18b8312cb0481a98800bb85?sender=u29d9a2d710d1b3546b285084
 
 Teams Chat:
 BC Laws - https://www.bclaws.gov.bc.ca/
